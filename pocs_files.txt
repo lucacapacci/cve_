@@ -1,7 +1,1 @@
-data_single/2026/CVE-2026-120705.json
-data_single/2026/CVE-2026-129242.json
-data_single/2026/CVE-2026-129243.json
-data_single/2026/CVE-2026-129244.json
-data_single/2026/CVE-2026-129245.json
-data_years/2026.json
 msf_metadata.json

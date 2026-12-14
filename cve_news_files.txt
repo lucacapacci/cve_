@@ -1,4 +1,4 @@
-cves/2026/CVE-2026-105519.json
 cves/2026/CVE-2026-142748.json
-cves/2026/CVE-2026-145705.json
-news/2026/12/2026-12-12.json
+cves/2026/CVE-2026-144435.json
+cves/2026/CVE-2026-145717.json
+news/2026/12/2026-12-13.json

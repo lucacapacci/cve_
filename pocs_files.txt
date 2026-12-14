@@ -1,9 +1,3 @@
-data_single/2023/CVE-2023-28434.json
-data_single/2023/CVE-2023-29492.json
-data_single/2026/CVE-2026-104798.json
-data_single/2026/CVE-2026-110796.json
-data_single/2026/CVE-2026-146603.json
-data_single/2026/CVE-2026-65014.json
-data_years/2023.json
+data_single/2026/CVE-2026-54237.json
 data_years/2026.json
 nuclei_cves.json

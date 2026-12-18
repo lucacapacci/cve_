@@ -1,13 +1,2 @@
-data_single/2012/CVE-2012-0016.json
-data_single/2013/CVE-2013-0074.json
-data_single/2013/CVE-2013-3896.json
-data_single/2017/CVE-2017-16651.json
-data_single/2017/CVE-2017-5255.json
-data_single/2019/CVE-2019-1003005.json
 data_years/2012.json
-data_years/2013.json
-data_years/2017.json
-data_years/2019.json
 edb_exploits.csv
-msf_metadata.json
-nuclei_cves.json

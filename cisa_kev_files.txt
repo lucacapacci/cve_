@@ -1,4 +1,14 @@
 cisa_kev.csv
 data_groups/cisa_kev_2026_1.csv
-data_single/2026/CVE-2026-133146.csv
+data_groups/cisa_kev_2026_8.csv
+data_single/2026/CVE-2026-146857.csv
+data_single/2026/CVE-2026-146859.csv
+data_single/2026/CVE-2026-146868.csv
+data_single/2026/CVE-2026-146879.csv
+data_single/2026/CVE-2026-146888.csv
+data_single/2026/CVE-2026-152070.csv
+data_single/2026/CVE-2026-152079.csv
+data_single/2026/CVE-2026-155111.csv
+data_single/2026/CVE-2026-155112.csv
+data_single/2026/CVE-2026-155117.csv
 data_years/cisa_kev_2026.csv

@@ -1,12 +1,1 @@
-cve/2026/CVE-2026-4878.json
-cve/2026/CVE-2026-80138.json
-cve/2026/CVE-2026-80184.json
-cve/2026/CVE-2026-80195.json
-cve/2026/CVE-2026-80203.json
-cve/2026/CVE-2026-80204.json
-cve/2026/CVE-2026-80205.json
-cve/2026/CVE-2026-80214.json
-cve/2026/CVE-2026-80234.json
-cve/2026/CVE-2026-80235.json
-cve/2026/CVE-2026-80348.json
 syncdate.json

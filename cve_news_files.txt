@@ -1,2 +1,3 @@
-cves/2026/CVE-2026-160591.json
+cves/2024/CVE-2024-55591.json
+cves/2025/CVE-2025-24472.json
 news/2026/12/2026-12-28.json

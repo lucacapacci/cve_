@@ -1,5 +1,7 @@
-cves/2026/CVE-2026-149118.json
+cves/2020/CVE-2020-15175.json
+cves/2026/CVE-2026-136270.json
 cves/2026/CVE-2026-152654.json
-cves/2026/CVE-2026-157642.json
+cves/2026/CVE-2026-157840.json
 cves/2026/CVE-2026-81735.json
 news/2026/12/2026-12-29.json
+news/2026/12/2026-12-30.json
